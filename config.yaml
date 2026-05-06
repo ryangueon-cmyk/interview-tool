@@ -1,0 +1,30 @@
+panel:
+  - name: Alice Chen
+    email: alice@yourcompany.com
+    focus_areas: [system design, architecture]
+  - name: Bob Smith
+    email: bob@yourcompany.com
+    focus_areas: [behavioral]
+  - name: Dana Lee
+    email: dana@yourcompany.com
+    focus_areas: [coding, problem solving]
+
+hiring_manager:
+  name: Carol Davis
+  email: carol@yourcompany.com
+  slack_id: U123ABC456
+  # slack_channel: "#hiring-eng"  # use channel instead of DM if preferred
+
+target_window:
+  start: "2026-05-10"
+  end: "2026-05-17"
+  working_hours: "09:00-17:00"
+  timezone: America/New_York
+
+# Overridden at runtime if not set here
+interview_duration_minutes: 45
+
+drive:
+  rubrics_folder_id: "REPLACE_WITH_FOLDER_ID"
+  question_bank_folder_id: "REPLACE_WITH_FOLDER_ID"
+  prep_packets_folder_id: "REPLACE_WITH_FOLDER_ID"
